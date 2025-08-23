@@ -1,0 +1,122 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+body {
+  /* background-color: black; */
+}
+nav {
+  width: 1440px;
+  height: 108px;
+  background-color: #daeb09;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 40px;
+  font-size: 17px;
+}
+nav ul li {
+  cursor: pointer;
+}
+.section-1 {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  width: 1440px;
+  height: 425px;
+  background-color: #feffee;
+  margin-top: 30px;
+}
+.section-1 .container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.section-1 .container h1 {
+  font-size: 48px;
+}
+.section-1 .container p {
+  font-size: 20px;
+}
+.btn-1 button {
+  padding: 8px 40px;
+  background-color: white;
+  border: 1px solid black;
+}
+.image-1 img {
+  width: 378px;
+  height: 440px;
+}
+.section-2 h1 {
+  text-align: center;
+  /* color: white; */
+  margin-top: 30px;
+  margin-bottom: 24px;
+}
+.images {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+.section-2 .images img {
+  width: 250px;
+  height: 260px;
+  border-radius: 8px;
+}
+.arrow-image {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 30px;
+  margin-bottom: 30px;
+}
+.section-5 h1 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+.section-5 .normal-image img {
+  margin-left: 100px;
+}
+.section-6 {
+  background-image: url(./images/cartoon\ background.jpg);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: 1350px;
+  height: 600px;
+  margin-left: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin-top: 30px;
+}
+.section-6 .footer {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-left: 100px;
+}
+.section-6 .footer h1 {
+  font-size: 50px;
+}
+.section-6 .footer p {
+  font-size: 22px;
+}
+.section-6 .footer .two-btn {
+  display: flex;
+  gap: 10px;
+}
+.section-6 .footer .two-btn .first-btn button {
+  padding: 8px 32px;
+  cursor: pointer;
+  font-size: 16px;
+}
+.section-6 .footer .two-btn .second-btn button {
+  padding: 8px 26px;
+  cursor: pointer;
+  font-size: 16px;
+}
