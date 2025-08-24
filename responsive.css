@@ -6,7 +6,8 @@ body {
   /* background-color: black; */
 }
 nav {
-  width: 1440px;
+  width: 1200px;
+  margin: auto;
   height: 108px;
   background-color: #daeb09;
   display: flex;
@@ -26,7 +27,8 @@ nav ul li {
   display: flex;
   align-items: center;
   justify-content: space-evenly;
-  width: 1440px;
+  width: 1200px;
+  margin: auto;
   height: 425px;
   background-color: #feffee;
   margin-top: 30px;
@@ -50,6 +52,10 @@ nav ul li {
 .image-1 img {
   width: 378px;
   height: 440px;
+}
+.section-2{
+  width: 1200px;
+  margin: auto;
 }
 .section-2 h1 {
   text-align: center;
@@ -75,11 +81,36 @@ nav ul li {
   margin-bottom: 30px;
 }
 .section-5 h1 {
-  text-align: center;
+  /* text-align: center; */
   margin-bottom: 30px;
 }
-.section-5 .normal-image img {
-  margin-left: 100px;
+.section-5 .childes{
+  display: flex;
+  /* background-color: red; */
+  width: 1200px;
+  margin: auto;
+  margin-bottom: 20px;
+  align-items: center;
+  justify-content: space-between;
+
+}
+.p-btn{
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.section-5 .childes .p-btn p{
+  font-size: 18px;
+}
+.section-5 .childes .p-btn .btn-5 button{
+  padding: 8px 16px;
+  background-color: #daeb09;
+  font-size: 15px;
+  border-radius: 8px;
+  border: none;
+}
+.image-child img{
+  padding-top: 6px;
 }
 .section-6 {
   background-image: url(./images/cartoon\ background.jpg);
@@ -93,6 +124,10 @@ nav ul li {
   flex-direction: column;
   justify-content: center;
   margin-top: 30px;
+}
+.section-6{
+  width: 1200px;
+  margin: auto;
 }
 .section-6 .footer {
   display: flex;
