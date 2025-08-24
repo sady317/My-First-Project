@@ -48,6 +48,7 @@ nav ul li {
   padding: 8px 40px;
   background-color: white;
   border: 1px solid black;
+  cursor: pointer;
 }
 .image-1 img {
   width: 378px;
@@ -108,6 +109,7 @@ nav ul li {
   font-size: 15px;
   border-radius: 8px;
   border: none;
+  cursor: pointer;
 }
 .image-child img{
   padding-top: 6px;
@@ -123,7 +125,12 @@ nav ul li {
   display: flex;
   flex-direction: column;
   justify-content: center;
-  margin-top: 30px;
+ 
+}
+
+ .section-6 .footer{
+  display: flex;
+
 }
 .section-6{
   width: 1200px;
@@ -135,11 +142,11 @@ nav ul li {
   gap: 10px;
   margin-left: 100px;
 }
-.section-6 .footer h1 {
+.section-6 .footer h2 {
   font-size: 50px;
 }
 .section-6 .footer p {
-  font-size: 22px;
+  font-size: 24px;
 }
 .section-6 .footer .two-btn {
   display: flex;
