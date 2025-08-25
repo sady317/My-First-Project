@@ -5,7 +5,11 @@
 body {
   /* background-color: black; */
 }
-nav {
+.nav-parents{
+  background-color: #DAEB09;
+
+}
+.nav-child {
   width: 1200px;
   margin: auto;
   height: 108px;
@@ -23,15 +27,19 @@ nav ul {
 nav ul li {
   cursor: pointer;
 }
+.section-1-parents{
+  background-color: #FEFFEE;
+}
 .section-1 {
   display: flex;
   align-items: center;
-  justify-content: space-evenly;
-  width: 1200px;
+  justify-content: space-around;
+max-width: 1200px;
   margin: auto;
   height: 425px;
   background-color: #feffee;
   margin-top: 30px;
+  /* margin-right: 20px; */
 }
 .section-1 .container {
   display: flex;
@@ -113,6 +121,9 @@ nav ul li {
 }
 .image-child img{
   padding-top: 6px;
+}
+.section-6-parents{
+  background-color: #A6D1F4;
 }
 .section-6 {
   background-image: url(./images/cartoon\ background.jpg);
