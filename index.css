@@ -147,29 +147,62 @@ max-width: 1200px;
   width: 1200px;
   margin: auto;
 }
-.section-6 .footer {
+.section-6 .divi {
   display: flex;
   flex-direction: column;
   gap: 10px;
   margin-left: 100px;
 }
-.section-6 .footer h2 {
+.section-6 .divi h2 {
   font-size: 50px;
 }
-.section-6 .footer p {
+.section-6 .divi p {
   font-size: 24px;
 }
-.section-6 .footer .two-btn {
+.section-6 .divi .two-btn {
   display: flex;
   gap: 10px;
 }
-.section-6 .footer .two-btn .first-btn button {
+.section-6 .divi .two-btn .first-btn button {
   padding: 8px 32px;
   cursor: pointer;
   font-size: 16px;
 }
-.section-6 .footer .two-btn .second-btn button {
+.section-6 .divi .two-btn .second-btn button {
   padding: 8px 26px;
   cursor: pointer;
   font-size: 16px;
 }
+ .footer-parents{
+  background-color: #1E1E1E;
+}
+.footer-child{
+  max-width: 1200px;
+  margin: auto;
+  border-radius: 4px;
+  background-color:#1E1E1E ;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+   align-items: center;
+ padding-top: 30px;
+ padding-bottom: 30px;
+}
+.footer-child .first-footer-child{
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+
+}
+.footer-child .first-footer-child h2{
+  font-size: 40px;
+}
+.footer-child .first-footer-child p{
+  font-size: 18px;
+}
+.footer-child .first-footer-child .icon-image img{
+  width: 200px;
+}
+  .footer-child .second-footer-child img{
+    width: 180px;
+  }
